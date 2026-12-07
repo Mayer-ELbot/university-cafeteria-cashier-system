@@ -1,0 +1,55 @@
+productId,name,category,price,available
+SW-01,Egyptian Falafel,Sandwiches,10.00,true
+SW-02,White Cheese,Sandwiches,15.00,true
+SW-03,Roumy Cheese,Sandwiches,20.00,true
+SW-04,Fries,Sandwiches,20.00,true
+SW-05,Fries and Roumy Cheese,Sandwiches,30.00,true
+SW-06,Luncheon Meat Fajita,Sandwiches,30.00,true
+SW-07,Luncheon Meat,Sandwiches,25.00,true
+SW-08,Alexandrian Liver,Sandwiches,35.00,true
+SW-09,Grilled Chicken,Sandwiches,60.00,true
+SW-10,Breaded Chicken,Sandwiches,60.00,true
+SW-11,Hot Dog,Sandwiches,35.00,true
+SW-12,Melted Cheese,Sandwiches,25.00,true
+SW-13,Kofta,Sandwiches,65.00,true
+SY-01,Egyptian Falafel,Syrian Sandwiches,20.00,true
+SY-02,Roumy Cheese,Syrian Sandwiches,35.00,true
+SY-03,Mixed Cheese,Syrian Sandwiches,40.00,true
+SY-04,Fries,Syrian Sandwiches,30.00,true
+SY-05,Fries and Roumy Cheese,Syrian Sandwiches,40.00,true
+SY-06,Luncheon Meat Fajita,Syrian Sandwiches,40.00,true
+SY-07,Liver,Syrian Sandwiches,45.00,true
+SY-08,Grilled Chicken,Syrian Sandwiches,70.00,true
+SY-09,Breaded Chicken,Syrian Sandwiches,70.00,true
+SY-10,Chicken Shawarma,Syrian Sandwiches,70.00,true
+SY-11,Hot Dog,Syrian Sandwiches,45.00,true
+SY-12,Kofta,Syrian Sandwiches,75.00,true
+FR-01,Fries Box,Fries,30.00,true
+FR-02,Fries Box with Roumy Cheese,Fries,35.00,true
+AD-01,Extra Fries,Add-ons,5.00,true
+CR-01,Fries Crepe,Crepes,65.00,true
+CR-02,Luncheon Meat Fajita Crepe,Crepes,70.00,true
+CR-03,Mixed Cheese Crepe,Crepes,75.00,true
+CR-04,Chicken Shawarma Crepe,Crepes,85.00,true
+CR-05,Breaded Chicken Crepe,Crepes,85.00,true
+CR-06,Hot Dog Crepe,Crepes,75.00,true
+CF-01,Latte,Coffee,25.00,true
+CF-02,Espresso,Coffee,20.00,true
+CF-03,Turkish Coffee,Coffee,20.00,true
+CF-04,Turkish Coffee with Milk,Coffee,25.00,true
+CF-05,Cappuccino,Coffee,25.00,true
+CF-06,Flat White,Coffee,25.00,true
+CF-07,Double Espresso,Coffee,30.00,true
+CF-08,Espresso Macchiato,Coffee,30.00,true
+CF-09,Lungo,Coffee,20.00,true
+CF-10,Mocha,Coffee,30.00,true
+HD-01,Tea,Hot Drinks,15.00,true
+HD-02,Flavored Tea,Hot Drinks,20.00,true
+HD-03,Tea with Milk,Hot Drinks,20.00,true
+HD-04,Anise Tea,Hot Drinks,15.00,true
+HD-05,Hot Chocolate,Hot Drinks,30.00,true
+HD-06,Hot Hibiscus Tea,Hot Drinks,15.00,true
+CD-01,Fresh Juice,Cold Drinks,35.00,true
+CD-02,Soft Drinks,Cold Drinks,20.00,true
+CD-03,Suntop,Cold Drinks,20.00,true
+CD-04,Water,Cold Drinks,8.00,true
