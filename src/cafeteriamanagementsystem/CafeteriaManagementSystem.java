@@ -19,4 +19,4 @@ public class CafeteriaManagementSystem {
      */
     public static void main(String[] args) {
     }
-    
+}
