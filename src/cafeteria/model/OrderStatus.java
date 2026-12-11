@@ -9,7 +9,7 @@ package cafeteria.model;
  * @author Rokai
  */
 public enum OrderStatus {
-    PENDING,
+PENDING,
 PREPARING,
 READY,
 COMPLETED,
