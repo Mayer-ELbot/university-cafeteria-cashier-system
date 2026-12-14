@@ -1,8 +1,4 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
- package  cafeteria.model;
+package cafeteria.model;
 
 import cafeteria.exception.InvalidInputException;
 import java.util.Locale;
@@ -10,33 +6,27 @@ import java.util.Locale;
 public class CashPayment extends Payment {
     private final double amountReceived;
     private double changeDue;
-
-    public CashPayment(String orderNumber, double amountDue, double amountReceived) throws InvalidInputException {
+    public CashPayment(String orderNumber, double amountDue, double amountReceived){
         super(orderNumber, amountDue);
-        if (!Double.isFinite(amountReceived) || amountReceived < 0) {
-            throw new InvalidInputException("Cash received must be zero or more.");
+        if(!Double.isFinite(amountReceived) || amountReceived < 0){
+            throw new InvalidInputException("Cash received must be zero or positive.");
         }
         this.amountReceived = amountReceived;
     }
-
     @Override
-    public boolean process() {
-        if (amountReceived < getAmountDue()) {
-            markFailure("Insufficient cash");
+    public boolean process(){
+        if(amountReceived < getAmountDue()){
+            changeDue = 0;
+            markFailure("Insufficient cash. Amount due is EGP " + String.format(Locale.US, "%.2f", getAmountDue()));
             return false;
         }
         changeDue = Math.round((amountReceived - getAmountDue()) * 100.0) / 100.0;
-        markSuccess("Cash accepted");
+        markSuccess("Cash payment accepted.");
         return true;
     }
-
-    public double getChangeDue() {
-        return changeDue;
-    }
-
+    public double getChangeDue(){ return changeDue; }
     @Override
-    public String getSummary() {
-        return String.format(Locale.US, "Cash received %.2f change %.2f",
-                amountReceived, changeDue);
+    public String getSummary(){
+        return String.format(Locale.US, "Cash received EGP %.2f | Change EGP %.2f", amountReceived, changeDue);
     }
 }
