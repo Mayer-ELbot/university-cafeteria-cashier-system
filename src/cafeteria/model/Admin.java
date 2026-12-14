@@ -1,23 +1,19 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package cafeteria.model;
 
-/**
- *
- * @author Rokai
- */
 public class Admin extends User {
-    private String role;
-    
-    public Admin(String username ,String password , int id ,String role){
-        super(id , username , password);
-        this.role=role;
-        
+    public Admin(String userId, String username, String password, String fullName){
+        super(userId, username, password, fullName);
     }
-    public String getRole(){
-        return role;
+    @Override
+    public boolean canManageMenu(){
+        return true;
     }
-    
+    @Override
+    public boolean canOperateCashier(){
+        return false;
+    }
+    @Override
+    public String getRoleName(){
+        return "Administrator";
+    }
 }

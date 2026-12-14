@@ -1,20 +1,19 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package cafeteria.model;
 
-/**
- *
- * @author Rokai
- */
 public class Cashier extends User {
-    private  int shiftNumber;
-    public Cashier(String username,String password,int id,int shiftNumber){
-        super(id ,username,password);
-        this.shiftNumber = shiftNumber;
+    public Cashier(String userId, String username, String password, String fullName){
+        super(userId, username, password, fullName);
     }
-    public int getShiftNumber(){
-        return shiftNumber;
+    @Override
+    public boolean canManageMenu(){
+        return false;
+    }
+    @Override
+    public boolean canOperateCashier(){
+        return true;
+    }
+    @Override
+    public String getRoleName(){
+        return "Cashier";
     }
 }

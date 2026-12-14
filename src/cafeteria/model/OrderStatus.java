@@ -1,17 +1,25 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Enum.java to edit this template
- */
 package cafeteria.model;
 
-/**
- *
- * @author Rokai
- */
+import cafeteria.exception.InvalidOrderStateException;
+
 public enum OrderStatus {
-PENDING,
-PREPARING,
-READY,
-COMPLETED,
-CANCELLED
+    NEW, QUEUED, PREPARING, READY, COMPLETED;
+
+    public boolean canTransitionTo(OrderStatus next){
+        switch(this){
+            case NEW: return next == QUEUED;
+            case QUEUED: return next == PREPARING;
+            case PREPARING: return next == READY;
+            case READY: return next == COMPLETED;
+            default: return false;
+        }
+    }
+    public OrderStatus nextActiveStatus(){
+        switch(this){
+            case QUEUED: return PREPARING;
+            case PREPARING: return READY;
+            case READY: return COMPLETED;
+            default: throw new InvalidOrderStateException("No next active status after " + this);
+        }
+    }
 }
