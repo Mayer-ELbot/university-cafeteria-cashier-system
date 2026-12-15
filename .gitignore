@@ -1,4 +1,5 @@
-/build/
-/nbproject/private/
+/target/
+/data/
 *.class
-university-cafeteria-cashier-system/
+/nbproject/private/
+/university-cafeteria-cashier-system/
