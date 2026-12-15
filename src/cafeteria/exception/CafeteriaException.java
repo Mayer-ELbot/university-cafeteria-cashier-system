@@ -8,7 +8,7 @@ package cafeteria.exception;
  *
  * @author Rokai
  */
-public class CafeteriaException extends Exception {
+public class CafeteriaException extends RuntimeException {
     public CafeteriaException (String message){
         super(message);
     }

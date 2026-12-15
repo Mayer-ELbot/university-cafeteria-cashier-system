@@ -55,6 +55,7 @@ public class Order {
         this.orderDate = orderDate;
         this.status = status;
         this.paid = paid;
+        this.discountName = discountName == null ? "None" : discountName;
         this.discountAmount = discountAmount;
         this.finalTotal = finalTotal;
         // if there is no payment summary, keep it empty
@@ -189,7 +190,7 @@ public class Order {
         return Math.round(total * 100.0) / 100.0;
     }
     // applies a discount and updates the final total
-    public void applyDiscount(String name, double amount){
+    public void applyDiscountSnapshot(String name, double amount){
         ensureEditable();
         if(name == null || name.isBlank() || name.contains(",") || !Double.isFinite(amount)){
             throw new InvalidInputException("Invalid discount");

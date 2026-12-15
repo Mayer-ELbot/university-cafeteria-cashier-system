@@ -1,26 +1,21 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package cafeteria.model;
 
-/**
- *
- * @author PC
- */
-public class FixedDiscount implements Discount {
-    private double amount;
+import cafeteria.exception.InvalidInputException;
 
-    public FixedDiscount(double amount) {
+public class FixedDiscount implements Discount {
+    private final String name;
+    private final double amount;
+    public FixedDiscount(String name, double amount){
+        if(name == null || name.isBlank() || name.contains(",") || !Double.isFinite(amount) || amount <= 0){
+            throw new InvalidInputException("Enter a discount name and a positive amount.");
+        }
+        this.name = name.trim();
         this.amount = amount;
     }
-    //subtracts a fixed dis amount from the total
     @Override
-    public double applyDiscount(double total){
-        double finalTotal = total - amount;
-        if(finalTotal>0){
-            return 0;
-        }
-        return finalTotal;
+    public String getName(){ return name; }
+    @Override
+    public double calculateDiscount(double subtotal){
+        return Math.min(amount, Math.max(0, subtotal));
     }
 }

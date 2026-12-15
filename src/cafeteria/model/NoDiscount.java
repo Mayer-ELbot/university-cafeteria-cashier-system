@@ -1,16 +1,14 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package cafeteria.model;
 
-/**
- *
- * @author PC
- */
-public class NoDiscount implements Discount{
-    //there's no discount ,so the customer pays the original price
+public class NoDiscount implements Discount {
     @Override
+    public String getName(){
+        return "No Discount";
+    }
+    @Override
+    public double calculateDiscount(double subtotal){
+        return 0.0;
+    }
     public double applyDiscount(double total){
         return total;
     }
